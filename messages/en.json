@@ -134,20 +134,20 @@
       },
       {
         "id": 2,
-        "title": "Task Management App",
-        "description": "Task management application with real-time collaboration",
-        "category": "filter-product",
-        "imageUrl": "/assets/img/masonry-portfolio/masonry-portfolio-2.jpg",
-        "githubUrl": "https://github.com/username/task-manager",
-        "appUrl": "https://taskflow-demo.vercel.app",
-        "client": "StartupXYZ",
-        "projectDate": "March 2024",
-        "technologies": ["React", "Node.js", "Socket.io", "MongoDB", "Redis"],
-        "detailImages": ["/assets/img/masonry-portfolio/masonry-portfolio-2.jpg", "/assets/img/masonry-portfolio/masonry-portfolio-4.jpg", "/assets/img/masonry-portfolio/masonry-portfolio-5.jpg", "/assets/img/portfolio/product-1.jpg"],
+        "title": "Vice Empire",
+        "description": "Millionaire life idle game with businesses, a fictional stock market and a daily-capped USDT balance, playable in the browser and as a Telegram Mini App",
+        "category": "filter-web",
+        "imageUrl": "/assets/img/masonry-portfolio/vice-empire/vice-empire-img-1.webp",
+        "githubUrl": "https://github.com/Viper12CU/vice-empire",
+        "appUrl": "",
+        "client": "Personal project",
+        "projectDate": "November 2026",
+        "technologies": ["React", "TypeScript", "NestJS", "PostgreSQL", "Prisma", "Tailwind CSS"],
+        "detailImages": ["/assets/img/masonry-portfolio/vice-empire/vice-empire-img-2.webp", "/assets/img/masonry-portfolio/vice-empire/vice-empire-img-3.webp", "/assets/img/masonry-portfolio/vice-empire/vice-empire-img-4.webp", "/assets/img/masonry-portfolio/vice-empire/vice-empire-img-5.webp"],
         "detailsDescription": [
-          "Task management application designed for remote teams. Allows creating projects, assigning tasks, setting deadlines, and collaborating in real-time with instant updates.",
-          "The backend architecture uses Node.js with Express and Socket.io for real-time communication. Redis was implemented for session caching and message queues.",
-          "The frontend was built with React and Context API for state management. Drag & drop was implemented to reorganize tasks and a real-time notification system."
+          "Vice Empire is a millionaire life idle game set in a fictional neon-styled city: you start selling lemonade and scale up by buying 8 businesses that produce in cycles with milestones that double the payout, investing in a fictional stock market with live prices and acquiring luxuries that grant a permanent multiplier. It includes net-worth status, a “New chapter” prestige that resets the empire in exchange for Influence, daily missions and a daily puzzle, a seasonal league and a city scene that changes with the player's local time (dawn, day, sunset and night). It is played in the browser and as a Telegram Mini App, with a responsive desktop version.",
+          "It is built as a monorepo with npm workspaces: the web app in React, TypeScript, Vite and Tailwind CSS; the API in NestJS with Prisma on PostgreSQL; and a shared game-configuration package that acts as the single source of truth for the economy (businesses, luxuries, stock market, plans and caps). All money moves through an append-only ledger, and deployment is done with Docker Compose and versioned database migrations.",
+          "Its most carefully crafted implementation detail is the two-balance economy with no conversion between them: in-game cash is generated without limit and can never be withdrawn, while the USDT balance only comes from specific actions with a global cap of $0.020 per day enforced on the server. All balance operations are atomic and written to the ledger within the same transaction, and deposits are confirmed via QvaPay webhook with HMAC signature verification or on-chain on the TON network; withdrawals are signed by the operator in a weekly batch."
         ]
       },
       {
